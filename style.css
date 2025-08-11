@@ -7,7 +7,7 @@
 html,
 body {
   width: 100%;
-  height: 100%;
+  height: 4000px;
   font-size: 10px;
   font-family: var(--primary-font);
 }
@@ -17,6 +17,7 @@ body {
   --primary-font: "Inter", sans-serif;
   --color-dark-blue: rgb(2, 4, 164);
   --primary-font-color: rgb(2, 0, 57);
+  --color-light-blue:#0018CC;
 }
 
 .header {
@@ -34,6 +35,9 @@ body {
     }
   }
   .header__nav {
+    .arrow {
+      display: none;
+    }
     .header__nav-links {
       display: flex;
       flex-direction: row;
@@ -65,11 +69,55 @@ body {
         border-radius: 5px;
       }
       .header__nav-links-btn:last-of-type {
-          background-color: var(--color-dark-blue);
+        background-color: var(--color-dark-blue);
         a {
           color: white;
         }
       }
     }
   }
+}
+.gallery {
+  width: 90%;
+  display: grid;
+  margin: 150px auto;
+  gap: 20px;
+  grid-template-columns: repeat(5, 1fr);
+  grid-template-rows: repeat(10, 100px);
+  .gallery-text {
+    h1 {
+      font-family: gelica, gelica Fallback, Georgia, serif;
+      font-size: 5.6rem;
+      font-weight: 700;
+    }
+    button {
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 1.6rem;
+      padding: 15px 45px;
+      border: none;
+      margin-top: 40px;
+      border-radius: 5px;
+      background-color: var(--color-light-blue);
+      color: white;
+    }
+  } 
+  .image-item{
+    img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    }
+  }
+  .gallery-text{
+    grid-row: 1/3;
+    grid-column: 1/-2;
+  }
+  .gallery-item-1{
+    grid-row: 1/4;
+  }
+    .gallery-item-2{
+    grid-row: 1/4;
+  }
+  
+
 }
